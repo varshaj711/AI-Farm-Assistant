@@ -1,0 +1,7 @@
+streamlit
+pandas
+gTTS
+streamlit-mic-recorder
+groq
+supabase
+requests

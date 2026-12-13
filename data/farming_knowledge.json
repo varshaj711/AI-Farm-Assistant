@@ -1,0 +1,78 @@
+
+[
+  {
+    "crop": "tomato",
+    "symptom": "yellow leaves",
+    "possible_causes": [
+      "Watering problems",
+      "Nutrient deficiency",
+      "Pest or disease damage"
+    ],
+    "checks": [
+      "Check whether older or newer leaves are affected",
+      "Check whether the soil is waterlogged or too dry",
+      "Look for spots, insects, or unusual patterns"
+    ],
+    "actions": [
+      "Check soil moisture before watering",
+      "Avoid unnecessary irrigation",
+      "Inspect affected leaves and seek local agricultural advice if symptoms spread"
+    ]
+  },
+  {
+    "crop": "tomato",
+    "symptom": "leaf spots",
+    "possible_causes": [
+      "Fungal or bacterial disease",
+      "Other environmental damage"
+    ],
+    "checks": [
+      "Check whether spots have yellow edges",
+      "Inspect whether spots are spreading to other leaves",
+      "Check whether leaves remain wet for long periods"
+    ],
+    "actions": [
+      "Avoid wetting foliage unnecessarily",
+      "Keep track of how quickly symptoms spread",
+      "Seek local agricultural advice before applying pesticides"
+    ]
+  },
+  {
+    "crop": "rice",
+    "symptom": "yellow leaves",
+    "possible_causes": [
+      "Nutrient deficiency",
+      "Water management problems",
+      "Pest or disease damage"
+    ],
+    "checks": [
+      "Check whether older or newer leaves are affected",
+      "Inspect for unusual spots or insects",
+      "Check field water conditions"
+    ],
+    "actions": [
+      "Review recent irrigation and fertilizer practices",
+      "Inspect affected plants",
+      "Consult a local agricultural expert if symptoms persist or spread"
+    ]
+  },
+  {
+    "crop": "chilli",
+    "symptom": "curling leaves",
+    "possible_causes": [
+      "Insect pests",
+      "Viral disease",
+      "Heat or water stress"
+    ],
+    "checks": [
+      "Inspect the undersides of leaves for insects",
+      "Check whether new leaves are distorted",
+      "Review recent heat and watering conditions"
+    ],
+    "actions": [
+      "Inspect affected plants carefully",
+      "Avoid applying pesticides without identifying the cause",
+      "Seek expert advice if new growth is severely distorted"
+    ]
+  }
+]
